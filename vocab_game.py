@@ -30,13 +30,13 @@ def show_result_dialog(ans1, ans2):
   if u_ans == "apple":
     st.success("✅ข้อ 1: ถูกต้อง")
     score += 1
-else:
+  else:
     st.error(f"❌ข้อ 1: ยังไม่ถูกต้อง (คุณคอบ '{u_ans1}')")
    # ตรวจข้อ 2
   if u_ans == "apple":
     st.success("✅ข้อ 2: ถูกต้อง")
     score += 1
-else:
+  else:
     st.error(f"❌ข้อ 2: ยังไม่ถูกต้อง (คุณคอบ '{u_ans2}')")
 
 
