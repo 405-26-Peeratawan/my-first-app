@@ -19,7 +19,7 @@ def reset_game():
 # 📌 ฟังก์ชัน MessageBox (Dialog)
 #-----------------------------
 @st.dialog("📊สรุปผลการเล่นเกม")
-def_show_result_dialog(ans1, ans2):
+def show_result_dialog(ans1, ans2):
   st.balloons()
   score = 0
 
