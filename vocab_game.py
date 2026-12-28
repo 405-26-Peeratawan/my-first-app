@@ -159,7 +159,7 @@ ans3 = st.text_input(
   value=st.session_state.ans3_val,
 )
 ans4 = st.text_input(
-  "ข้อ 4: Money climbs up the tree to get `c _ _ o n _ t `.🥥",
+  "ข้อ 4: Monkey climbs up the tree to get a `c _ _ o n _ t `.🥥",
   value=st.session_state.ans4_val,
 )
 ans5 = st.text_input(
