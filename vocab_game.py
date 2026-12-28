@@ -95,7 +95,7 @@ def show_result_dialog(ans1, ans2):
   else:
     st.error(f"❌ข้อ 6: ยังไม่ถูกต้อง (คุณคอบ '{u_ans6}')")
   # ตรวจข้อ 7
-  if u_ans3 == "phone":
+  if u_ans7 == "phone":
     st.success("✅ข้อ 7: ถูกต้อง")
     score += 1
   else:
